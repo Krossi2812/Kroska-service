@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380" role="img" aria-label="Bild-Platzhalter: Service-Transporter und Anhänger">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#2A313B" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="380" fill="#1C2128"/>
+  <rect width="600" height="380" fill="url(#grid)"/>
+  <rect x="24" y="24" width="552" height="332" rx="12" fill="none" stroke="#363F4B" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <!-- Stylized service van icon -->
+  <g transform="translate(182, 105)" stroke="#E2E6EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M24 34h122l28 38h32c10 0 18 8 18 18v34H24V34z"/>
+    <path d="M146 34v38h28" stroke="#94A3B8"/>
+    <line x1="24" y1="92" x2="146" y2="92" stroke="#EA580C" stroke-width="3.5"/>
+    <circle cx="64" cy="128" r="18" fill="#1C2128" stroke="#EA580C"/>
+    <circle cx="182" cy="128" r="18" fill="#1C2128" stroke="#EA580C"/>
+  </g>
+  <rect x="195" y="286" width="210" height="32" rx="16" fill="#262D36" stroke="#3B4554"/>
+  <text x="300" y="307" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#CBD5E1" text-anchor="middle" letter-spacing="0.06em">BILD-PLATZHALTER • GERÄT 06</text>
+</svg>

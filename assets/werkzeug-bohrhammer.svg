@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380" role="img" aria-label="Bild-Platzhalter: Akku-Bohrhammer-System">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#2A313B" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="380" fill="#1C2128"/>
+  <rect width="600" height="380" fill="url(#grid)"/>
+  <rect x="24" y="24" width="552" height="332" rx="12" fill="none" stroke="#363F4B" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <!-- Stylized rotary hammer icon -->
+  <g transform="translate(195, 108)" stroke="#E2E6EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M30 42h96l16 14v28l-16 14H30a12 12 0 0 1-12-12V54a12 12 0 0 1 12-12z"/>
+    <path d="M142 62h24v16h-24" stroke="#EA580C"/>
+    <path d="M166 70h44" stroke="#EA580C" stroke-width="5"/>
+    <path d="M52 98l-10 44h28l8-44"/>
+    <rect x="36" y="142" width="42" height="16" rx="4" stroke="#EA580C"/>
+    <path d="M108 98v30" stroke="#94A3B8"/>
+    <line x1="52" y1="58" x2="88" y2="58" stroke="#94A3B8" stroke-width="3"/>
+    <line x1="52" y1="70" x2="88" y2="70" stroke="#94A3B8" stroke-width="3"/>
+  </g>
+  <rect x="195" y="286" width="210" height="32" rx="16" fill="#262D36" stroke="#3B4554"/>
+  <text x="300" y="307" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#CBD5E1" text-anchor="middle" letter-spacing="0.06em">BILD-PLATZHALTER • GERÄT 02</text>
+</svg>
